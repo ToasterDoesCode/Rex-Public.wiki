@@ -1,1 +1,1 @@
-Hello folks, welcome to the Rex Wiki!
+# Hello folks, welcome to the Rex Wiki!
