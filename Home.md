@@ -1,5 +1,5 @@
-# Hello Folks
+# Hello Folks, welcome to the Rex Wiki!
 
-Test text
+text
 
-More text
+text
